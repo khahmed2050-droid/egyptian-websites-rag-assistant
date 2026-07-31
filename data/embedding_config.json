@@ -1,0 +1,14 @@
+{
+  "model_name": "intfloat/multilingual-e5-small",
+  "backend": "sentence_transformers_e5",
+  "embedding_dimension": 384,
+  "number_of_chunks": 1500,
+  "text_field": "search_text",
+  "query_prefix": "query: ",
+  "passage_prefix": "passage: ",
+  "normalize_embeddings": true,
+  "batch_size": 32,
+  "dtype": "float32",
+  "first_chunk_id": "EG-001_chunk_000",
+  "last_chunk_id": "EG-140_chunk_010"
+}

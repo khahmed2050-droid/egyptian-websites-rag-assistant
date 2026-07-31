@@ -1,0 +1,51 @@
+{
+  "retriever": "hybrid",
+  "best_retriever_by_metrics": "hybrid",
+  "hybrid_alpha": 0.65,
+  "retrieval_k": 20,
+  "max_context_chunks": 4,
+  "max_chunks_per_document": 2,
+  "prompt_style": "strict",
+  "evaluation_queries": 28,
+  "evaluation_k": 3,
+  "selection_priority": [
+    "mrr",
+    "hit_rate_at_3",
+    "recall_at_3",
+    "precision_at_3"
+  ],
+  "metrics": [
+    {
+      "retriever": "tfidf",
+      "alpha": null,
+      "precision_at_3": 0.35714285714285715,
+      "recall_at_3": 0.6589285714285714,
+      "hit_rate_at_3": 0.8214285714285714,
+      "mrr": 0.7976190476190477
+    },
+    {
+      "retriever": "bm25",
+      "alpha": null,
+      "precision_at_3": 0.3333333333333333,
+      "recall_at_3": 0.6446428571428572,
+      "hit_rate_at_3": 0.75,
+      "mrr": 0.75
+    },
+    {
+      "retriever": "semantic",
+      "alpha": null,
+      "precision_at_3": 0.369047619047619,
+      "recall_at_3": 0.7095238095238096,
+      "hit_rate_at_3": 0.8928571428571429,
+      "mrr": 0.8154761904761905
+    },
+    {
+      "retriever": "hybrid",
+      "alpha": 0.65,
+      "precision_at_3": 0.44047619047619047,
+      "recall_at_3": 0.7577380952380952,
+      "hit_rate_at_3": 0.9285714285714286,
+      "mrr": 0.8690476190476191
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+[
+  {
+    "case_type": "weak_or_partial_case",
+    "query_id": "Q010",
+    "query": "عايز أحجز أتوبيس يسافر بين المحافظات والمدن المصرية",
+    "correct_websites": [
+      "EG-050"
+    ],
+    "retrieved_websites": [
+      "EG-044",
+      "EG-041",
+      "EG-046"
+    ],
+    "failure_layer": "retrieval",
+    "failure_reason": "No manually relevant website appeared in the top three results.",
+    "proposed_fix": "Improve search_text terms or add representative paraphrases to retrieval_topics.",
+    "metrics": {
+      "precision_at_3": 0.0,
+      "recall_at_3": 0.0,
+      "hit_rate_at_3": 0.0,
+      "mrr": 0.0
+    }
+  },
+  {
+    "case_type": "weak_or_partial_case",
+    "query_id": "Q018",
+    "query": "فين أبيع أو أشتري عربية مستعملة وأقارن الأسعار في مصر؟",
+    "correct_websites": [
+      "EG-081",
+      "EG-082",
+      "EG-083",
+      "EG-085",
+      "EG-086"
+    ],
+    "retrieved_websites": [
+      "EG-002",
+      "EG-008",
+      "EG-084"
+    ],
+    "failure_layer": "retrieval",
+    "failure_reason": "No manually relevant website appeared in the top three results.",
+    "proposed_fix": "Improve search_text terms or add representative paraphrases to retrieval_topics.",
+    "metrics": {
+      "precision_at_3": 0.0,
+      "recall_at_3": 0.0,
+      "hit_rate_at_3": 0.0,
+      "mrr": 0.0
+    }
+  },
+  {
+    "case_type": "weak_or_partial_case",
+    "query_id": "Q004",
+    "query": "أريد جريدة مصرية بالإنجليزية تتابع الاقتصاد والأعمال",
+    "correct_websites": [
+      "EG-011",
+      "EG-020"
+    ],
+    "retrieved_websites": [
+      "EG-131",
+      "EG-092",
+      "EG-020"
+    ],
+    "failure_layer": "retrieval_ranking",
+    "failure_reason": "A relevant website was retrieved but did not rank first.",
+    "proposed_fix": "Review hybrid alpha and the balance between website-name and category metadata.",
+    "metrics": {
+      "precision_at_3": 0.3333333333333333,
+      "recall_at_3": 0.5,
+      "hit_rate_at_3": 1.0,
+      "mrr": 0.3333333333333333
+    }
+  }
+]

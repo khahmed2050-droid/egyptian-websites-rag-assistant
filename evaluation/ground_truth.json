@@ -1,0 +1,43 @@
+[
+  {"query_id":"Q001","query":"ما معلومات موقع Jumia Egypt؟","query_type":"direct","category_key":"ecommerce","relevant_website_ids":["EG-001"]},
+  {"query_id":"Q002","query":"عايز متجر مصري أشتري منه موبايل أو أجهزة إلكترونية بالتقسيط","query_type":"paraphrase","category_key":"ecommerce","relevant_website_ids":["EG-004","EG-005","EG-006","EG-009","EG-010"]},
+
+  {"query_id":"Q003","query":"ما معلومات موقع Youm7؟","query_type":"direct","category_key":"news","relevant_website_ids":["EG-012"]},
+  {"query_id":"Q004","query":"أريد جريدة مصرية بالإنجليزية تتابع الاقتصاد والأعمال","query_type":"paraphrase","category_key":"news","relevant_website_ids":["EG-011","EG-020"]},
+
+  {"query_id":"Q005","query":"ما خدمات Egyptian Tax Authority؟","query_type":"direct","category_key":"government","relevant_website_ids":["EG-022"]},
+  {"query_id":"Q006","query":"فين أقدم شكوى لحماية حقوقي كمستهلك في مصر؟","query_type":"paraphrase","category_key":"government","relevant_website_ids":["EG-026"]},
+
+  {"query_id":"Q007","query":"ما معلومات منصة Vezeeta؟","query_type":"direct","category_key":"health","relevant_website_ids":["EG-031"]},
+  {"query_id":"Q008","query":"محتاج أطلب دواء أو أرفع روشتة ويوصلني داخل مصر","query_type":"paraphrase","category_key":"health","relevant_website_ids":["EG-032","EG-033","EG-034","EG-035","EG-036"]},
+
+  {"query_id":"Q009","query":"ما خدمات موقع EGYPTAIR؟","query_type":"direct","category_key":"travel","relevant_website_ids":["EG-041"]},
+  {"query_id":"Q010","query":"عايز أحجز أتوبيس يسافر بين المحافظات والمدن المصرية","query_type":"paraphrase","category_key":"travel","relevant_website_ids":["EG-050"]},
+
+  {"query_id":"Q011","query":"ما معلومات منصة WUZZUF؟","query_type":"direct","category_key":"jobs","relevant_website_ids":["EG-051"]},
+  {"query_id":"Q012","query":"بدور على شغل في مصر وأريد فلترة الوظائف حسب المحافظة","query_type":"paraphrase","category_key":"jobs","relevant_website_ids":["EG-052","EG-053","EG-056","EG-058","EG-060"]},
+
+  {"query_id":"Q013","query":"ما معلومات موقع Aqarmap Egypt؟","query_type":"direct","category_key":"realestate","relevant_website_ids":["EG-062"]},
+  {"query_id":"Q014","query":"عايز أدور على شقة للبيع أو الإيجار حسب المنطقة والسعر","query_type":"paraphrase","category_key":"realestate","relevant_website_ids":["EG-061","EG-062","EG-063","EG-065","EG-068"]},
+
+  {"query_id":"Q015","query":"ما معلومات منصة elmenus؟","query_type":"direct","category_key":"food","relevant_website_ids":["EG-071"]},
+  {"query_id":"Q016","query":"محتاج تطبيق يوصل بقالة واحتياجات البيت بسرعة في مصر","query_type":"paraphrase","category_key":"food","relevant_website_ids":["EG-072","EG-073","EG-074","EG-075","EG-079","EG-080"]},
+
+  {"query_id":"Q017","query":"ما معلومات موقع ContactCars؟","query_type":"direct","category_key":"automotive","relevant_website_ids":["EG-081"]},
+  {"query_id":"Q018","query":"فين أبيع أو أشتري عربية مستعملة وأقارن الأسعار في مصر؟","query_type":"paraphrase","category_key":"automotive","relevant_website_ids":["EG-081","EG-082","EG-083","EG-085","EG-086"]},
+
+  {"query_id":"Q019","query":"ما معلومات منصة WATCH IT؟","query_type":"direct","category_key":"entertainment","relevant_website_ids":["EG-092"]},
+  {"query_id":"Q020","query":"عايز متجر مصري لألعاب الفيديو والأجهزة والأكواد","query_type":"paraphrase","category_key":"entertainment","relevant_website_ids":["EG-096","EG-097","EG-098","EG-099","EG-100"]},
+
+  {"query_id":"Q021","query":"ما معلومات منصة MaharaTech؟","query_type":"direct","category_key":"community","relevant_website_ids":["EG-103"]},
+  {"query_id":"Q022","query":"أبحث عن مجتمع في القاهرة يدعم رواد الأعمال بالتدريب والتشبيك","query_type":"paraphrase","category_key":"community","relevant_website_ids":["EG-104","EG-105","EG-106","EG-107"]},
+
+  {"query_id":"Q023","query":"ما معلومات مؤتمر Cairo ICT؟","query_type":"direct","category_key":"events","relevant_website_ids":["EG-111"]},
+  {"query_id":"Q024","query":"ما المهرجانات السينمائية التي تقام في مصر؟","query_type":"paraphrase","category_key":"events","relevant_website_ids":["EG-118","EG-119"]},
+
+  {"query_id":"Q025","query":"ما معلومات موقع Yallakora؟","query_type":"direct","category_key":"sports","relevant_website_ids":["EG-122"]},
+  {"query_id":"Q026","query":"فين أحجز تذاكر مباريات أو فعاليات رياضية في مصر؟","query_type":"paraphrase","category_key":"sports","relevant_website_ids":["EG-124"]},
+
+  {"query_id":"Q027","query":"ما معلومات موقع Central Bank of Egypt؟","query_type":"direct","category_key":"finance","relevant_website_ids":["EG-132"]},
+  {"query_id":"Q028","query":"أريد منصات مصرية لمتابعة البورصة أو بدء الاستثمار","query_type":"paraphrase","category_key":"finance","relevant_website_ids":["EG-131","EG-137","EG-138","EG-139","EG-140"]}
+]

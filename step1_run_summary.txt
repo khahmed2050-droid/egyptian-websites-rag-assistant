@@ -1,0 +1,12 @@
+Input records: 140
+Output documents: 140
+Validation: PASSED
+Saved to: /mnt/data/egyptian_websites_rag_project/data/documents.json
+Sample:
+{
+  "document_id": 1,
+  "doc_id": "EG-001",
+  "title": "Jumia Egypt",
+  "doc_type": "E-Commerce",
+  "word_count": 606
+}

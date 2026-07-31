@@ -1,0 +1,12 @@
+{
+  "collection_name": "website_rag_chunks",
+  "persist_directory": "chroma_store",
+  "vector_store_backend": "chromadb",
+  "distance_metric": "cosine",
+  "number_of_records": 1500,
+  "embedding_model": "intfloat/multilingual-e5-small",
+  "embedding_backend": "sentence_transformers_e5",
+  "embedding_dimension": 384,
+  "document_field": "chunk_text",
+  "embedding_source_field": "search_text"
+}
